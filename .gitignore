@@ -1,0 +1,13 @@
+# Firebase servis anahtarını (JSON) gizle
+kontrolpanel-firebase-adminsdk-fbsvc-5979751ab9.json
+
+# Streamlit yerel ayarlarını ve gizli bilgilerini gizle
+.streamlit/
+
+# Python derleme dosyalarını gizle
+__pycache__/
+*.pyc
+
+# İşletim sistemi kalıntılarını gizle
+.DS_Store
+Thumbs.db
